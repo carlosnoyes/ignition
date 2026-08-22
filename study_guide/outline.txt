@@ -9,7 +9,7 @@ This guide will have **two goals at the same time**:
 1. Get you through every required Ignition 8.3 Inductive University challenge.
 2. Make sure you actually understand Ignition well enough to use it on real automation projects afterward.
 
-Each major chapter of the eventual study guide should contain:
+Each major chapter of the eventual study guide should contain: 
 
 * Concepts you must understand
 * Important terminology
